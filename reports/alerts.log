@@ -1,0 +1,7 @@
+[ALERT] Suspicious Login Activity
+User: ahmed
+Source IP: 198.51.100.25
+Failed Attempts: 4
+Severity: HIGH
+Successful Login After Failures: True
+----------------------------------------
