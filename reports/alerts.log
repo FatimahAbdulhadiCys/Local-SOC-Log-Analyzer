@@ -5,3 +5,10 @@ Failed Attempts: 4
 Severity: HIGH
 Successful Login After Failures: True
 ----------------------------------------
+[ALERT] Suspicious Login Activity
+User: layla
+Source IP: 203.0.113.20
+Failed Attempts: 3
+Severity: MEDIUM
+Successful Login After Failures: False
+----------------------------------------
